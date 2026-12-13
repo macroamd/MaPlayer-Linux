@@ -1,0 +1,9 @@
+{
+  "name": "maplayer-desktop",
+  "productName": "MaPlayer",
+  "version": "1.7.0",
+  "description": "Reproductor de audio local y radios online — MaPlayer, por Macroamd.",
+  "author": "Macroamd",
+  "main": "main.js",
+  "private": true
+}
