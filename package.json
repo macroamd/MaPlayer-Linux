@@ -5,5 +5,30 @@
   "description": "Reproductor de audio local y radios online — MaPlayer, por Macroamd.",
   "author": "Macroamd",
   "main": "main.js",
-  "private": true
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux AppImage --x64 --publish never"
+  },
+  "build": {
+    "appId": "com.macroamd.maplayer",
+    "productName": "MaPlayer",
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json",
+      "app/**/*"
+    ],
+    "linux": {
+      "target": "AppImage",
+      "executableName": "maplayer",
+      "icon": "app/icons/icon-512.png",
+      "category": "AudioVideo",
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "31.7.7",
+    "electron-builder": "26.18.0"
+  }
 }

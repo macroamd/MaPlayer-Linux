@@ -21,6 +21,15 @@ chmod +x MaPlayer-1.7.0-x86_64.AppImage
 ## Ejecutar desde el código
 
 ```bash
-npm install --save-dev electron
-npx electron .
+npm install
+npm start
 ```
+
+## Compilar la AppImage
+
+```bash
+npm install
+npm run dist
+```
+
+El resultado queda en `dist/MaPlayer-<versión>-x86_64.AppImage`.
